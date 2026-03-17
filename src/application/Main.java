@@ -7,13 +7,14 @@ import services.ClienteServiceJSON;
 import services.ClienteServiceXML;
 
 import java.util.Scanner;
+import java.util.UUID;
 
 public class Main {
 
         public static void main(String[] args) {
 
             var cliente = new Cliente();
-            cliente.setId();
+            cliente.setId(UUID.randomUUID());
             cliente.setNome("João Silva");
             cliente.setCpf("123.456.789-00");
             cliente.setEmail("joao.silva@teste.com");

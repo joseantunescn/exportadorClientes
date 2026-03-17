@@ -14,7 +14,7 @@ public class Cliente {
         return id;
     }
 
-    public void setId() {
+    public void setId(UUID id) {
         this.id = id;
     }
 
